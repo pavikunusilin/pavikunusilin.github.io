@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pavi Kunusilin</title>
-<meta name="description" content="Software engineer, product and delivery lead in Kuala Lumpur. Founder of :e. Open to roles, projects and partnerships.">
+<meta name="description" content="Software engineer, product and delivery lead in Kuala Lumpur. Founder of :e and co-founder of Peak Agency. Open to roles, projects and partnerships.">
 <meta property="og:title" content="Pavi Kunusilin">
-<meta property="og:description" content="Software engineer, product and delivery lead in Kuala Lumpur. Founder of :e.">
+<meta property="og:description" content="Software engineer, product and delivery lead in Kuala Lumpur. Founder of :e and co-founder of Peak Agency.">
 <meta property="og:url" content="https://pavikunusilin.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230e0e0e%22/%3E%3Ccircle cx=%2223%22 cy=%2223%22 r=%223.5%22 fill=%22%23ff4d2e%22/%3E%3C/svg%3E">
 <meta name="claude:search" content="A minimal digital business card for a software engineer and product delivery lead in Kuala Lumpur. Visitors see a single black card with quick contact buttons, then tap to open a longer profile with selected work, ventures and contact details. Similar to a link-in-bio page or an electronic calling card reached from a QR code.">
@@ -49,7 +49,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div></div>
 <div>
 <h1>Pavi Kunusilin<i>.</i></h1>
-<p>Software engineer, product and delivery lead<br>Founder of :e</p>
+<p>Software engineer, product and delivery lead<br>Founder of :e<br>Co-founder of Peak Agency</p>
 </div>
 </section>
 
@@ -230,7 +230,7 @@ btn.addEventListener('click',()=>setOpen(btn.getAttribute('aria-expanded')!=='tr
 document.querySelector('.card').addEventListener('click',()=>{if(more.hidden)setOpen(true,true)});
 if(location.hash==='#more')setOpen(true,false);
 
-const details='Pavi Kunusilin\nSoftware engineer, product and delivery lead. Founder of :e\nPhone and WhatsApp: +60 13 251 6527\nEmail: pavi.kunusilin@live.com\nLinkedIn: https://www.linkedin.com/in/pavikunusilin/\nGitHub: https://github.com/pavikunusilin\nCard: '+CARD_URL;
+const details='Pavi Kunusilin\nSoftware engineer, product and delivery lead. Founder of :e and co-founder of Peak Agency\nPhone and WhatsApp: +60 13 251 6527\nEmail: pavi.kunusilin@live.com\nLinkedIn: https://www.linkedin.com/in/pavikunusilin/\nGitHub: https://github.com/pavikunusilin\nCard: '+CARD_URL;
 async function copy(t,what){
   try{await navigator.clipboard.writeText(t);note.textContent=what+' copied.'}
   catch(e){note.textContent='Copying is blocked here. Press and hold the details above to copy them.'}
