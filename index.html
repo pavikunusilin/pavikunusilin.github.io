@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pavi Kunusilin</title>
+<meta name="description" content="Software engineer, product and delivery lead in Kuala Lumpur. Founder of :e. Open to roles, projects and partnerships.">
+<meta property="og:title" content="Pavi Kunusilin">
+<meta property="og:description" content="Software engineer, product and delivery lead in Kuala Lumpur. Founder of :e.">
+<meta property="og:url" content="https://pavikunusilin.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230e0e0e%22/%3E%3Ccircle cx=%2223%22 cy=%2223%22 r=%223.5%22 fill=%22%23ff4d2e%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="A minimal digital business card for a software engineer and product delivery lead in Kuala Lumpur. Visitors see a single black card with quick contact buttons, then tap to open a longer profile with selected work, ventures and contact details. Similar to a link-in-bio page or an electronic calling card reached from a QR code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, exact, personal: a calling card handed over, then a conversation
+   IDEA a printed business card that unfolds into a one-page profile
+   PICTURE the card itself, solid ink on white, one vermilion mark
+   COLOUR white ground, near-black ink and card, vermilion #ff4d2e accent; night inverts the card
+   TYPE Geist throughout, light for big text, medium for labels
+   LAYOUT one 600px column: card, actions, open button, then the unfolded sheet */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0c0c);--ink:light-dark(#0e0e0e,#f1f0ec);--mute:light-dark(#6b6b6b,#9a9a96);--rule:light-dark(#e6e6e6,#262626);--card:light-dark(#0e0e0e,#f1f0ec);--cardink:light-dark(#f4f3ef,#0e0e0e);--acc:#ff4d2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.col{width:min(600px,100%);margin:0 auto;padding:clamp(24px,7vh,72px) max(20px,env(safe-area-inset-left,0px)) 64px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="col">
+
+<style>
+.card{position:relative;aspect-ratio:1.75/1;background:var(--card);color:var(--cardink);border-radius:10px;padding:clamp(18px,5vw,30px);display:grid;grid-template-rows:auto 1fr auto;box-shadow:0 30px 60px -30px light-dark(#0e0e0e66,#00000000)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:500;opacity:.7}
+.mono{font-size:15px;font-weight:700;letter-spacing:-.02em;opacity:1}
+.card h1{grid-row:3;margin:0;font-weight:300;font-size:clamp(30px,8.4vw,46px);line-height:1;letter-spacing:-.035em}
+.card h1 i{font-style:normal;color:var(--acc)}
+.card p{margin:10px 0 0;font-size:clamp(13px,3.4vw,15px);opacity:.75;line-height:1.35}
+.tick{position:absolute;right:clamp(18px,5vw,30px);bottom:clamp(18px,5vw,30px);width:34px;height:34px}
+</style>
+<section class="card" aria-label="Business card">
+<div class="top"><span class="mono">PK</span><span>Kuala Lumpur</span></div>
+<div></div>
+<div>
+<h1>Pavi Kunusilin<i>.</i></h1>
+<p>Software engineer, product and delivery lead<br>Founder of :e</p>
+</div>
+</section>
+
+<style>
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.act{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 4px;min-height:44px;text-decoration:none;font-size:13px;font-weight:500;color:var(--ink)}
+.act+.act{border-left:1px solid var(--rule)}
+.act svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.act:hover svg{stroke:var(--acc)}
+.lede{font-size:clamp(19px,4.6vw,22px);font-weight:300;line-height:1.4;letter-spacing:-.01em;margin:34px 0 0;text-wrap:pretty}
+.open{display:flex;align-items:center;gap:12px;margin-top:26px;border:0;background:none;padding:10px 0;min-height:44px;font-weight:500}
+.plus{width:36px;height:36px;border-radius:50%;background:var(--acc);display:grid;place-items:center;transition:transform .4s cubic-bezier(.3,.7,.2,1)}
+.plus svg{width:14px;height:14px;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.open[aria-expanded=true] .plus{transform:rotate(45deg)}
+</style>
+<nav class="acts" aria-label="Contact">
+<a class="act" href="tel:+60132516527"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+<a class="act" href="https://wa.me/60132516527"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg>WhatsApp</a>
+<a class="act" href="mailto:pavi.kunusilin@live.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>Email</a>
+<a class="act" href="https://www.linkedin.com/in/pavikunusilin/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
+</nav>
+
+<p class="lede">I turn vague asks into plans, and plans into shipped software. Eight years building product, now open to roles, projects and partnerships.</p>
+
+<button class="open" id="open" type="button" aria-expanded="false" aria-controls="more"><span class="plus"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span><span id="openlab">More about me</span></button>
+
+<style>
+.more{margin-top:12px}
+.sec{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:6px 20px;padding:26px 0;border-top:1px solid var(--rule)}
+.more.go .sec{animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sec h2{margin:0;font-size:14px;font-weight:500;color:var(--mute);line-height:1.6}
+.sec p{margin:0 0 10px}
+.sec p:last-child{margin:0}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.items b{font-weight:500;display:block}
+.items span{color:var(--mute)}
+.yr{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
+.work li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:0 12px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nums b{display:block;font-weight:300;font-size:clamp(30px,8vw,40px);letter-spacing:-.03em;line-height:1.05;white-space:nowrap}
+.nums span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
+.plain{list-style:none;margin:0;padding:0}
+.plain li{padding:1px 0}
+.cont{list-style:none;margin:0;padding:0}
+.cont li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.cont li:last-child{border:0}
+.cont span{color:var(--mute);font-size:14px}
+.cont a{text-decoration:none;font-weight:500;overflow-wrap:anywhere;text-align:right}
+.cont a:hover{color:var(--acc)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{border:1px solid var(--ink);background:none;border-radius:999px;padding:10px 18px;min-height:44px;font-size:14px;font-weight:500}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.note{font-size:13px;color:var(--mute);min-height:1.5em;margin:10px 0 0}
+.end{margin-top:40px;font-size:13px;color:var(--mute)}
+@media(max-width:520px){.sec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="more" id="more" hidden>
+
+<section class="sec" style="--i:0">
+<h2>About</h2>
+<div>
+<p>I spent eight years at Mindvalley, joining through a mob-programming apprenticeship and leaving as the engineer who planned and led delivery of a new customer CRM.</p>
+<p>I'm strongest where planning meets building: writing the plan, managing the dependencies, catching problems before they ship, and getting it live on the date I said.</p>
+</div>
+</section>
+
+<section class="sec" style="--i:1">
+<h2>Open to</h2>
+<div>
+<ul class="plain">
+<li>Engineering, product and program leadership roles</li>
+<li>Senior software engineering roles</li>
+<li>Freelance and contract projects</li>
+<li>Partnerships on AI products</li>
+</ul>
+<p style="margin-top:10px;color:var(--mute)">Available from 17 January 2027. Hybrid in the Klang Valley, or remote.</p>
+</div>
+</section>
+
+<section class="sec" style="--i:2">
+<h2>How I help</h2>
+<ul class="items">
+<li><b>Plan and run delivery</b><span>PRDs, phased roadmaps, MVP backlogs with success criteria, and visible status until it ships.</span></li>
+<li><b>Build web apps and internal tools</b><span>Full stack in TypeScript or Elixir, from CRMs and admin tools to member-facing products.</span></li>
+<li><b>Put AI to work</b><span>Agent workflows on Claude Code, MCP integrations and automation that takes repetitive work off a team.</span></li>
+<li><b>Make shipping safe</b><span>CI/CD, deploy gates and database migrations that don't wake anyone up.</span></li>
+</ul>
+</section>
+
+<section class="sec" style="--i:3">
+<h2>Selected work</h2>
+<ul class="items work">
+<li><span class="yr">2026</span><div><b>Customer CRM</b><span>Wrote the PRD and an MVP of 6 epics and about 50 tickets, owned the delivery pipeline, and shipped the first writes into the company's identity system.</span></div></li>
+<li><span class="yr">2026</span><div><b>Safe delivery for an AI-built codebase</b><span>Closed nine CI gaps and added a deploy gate and a migration rule the team adopted.</span></div></li>
+<li><span class="yr">2024–25</span><div><b>Member home</b><span>The Mega Nav, onboarding checklist and a personalised Today page for every subscription type.</span></div></li>
+<li><span class="yr">2021–26</span><div><b>Localisation</b><span>Five years owning translations for a multi-locale product, with CI automation.</span></div></li>
+</ul>
+</section>
+
+<section class="sec" style="--i:4">
+<h2>In numbers</h2>
+<div class="nums">
+<div><b>8</b><span>years shipping product</span></div>
+<div><b>488</b><span>pull requests authored</span></div>
+<div><b>~576</b><span>reviews of others' work</span></div>
+</div>
+</section>
+
+<section class="sec" style="--i:5">
+<h2>Ventures</h2>
+<ul class="items">
+<li><b>:e</b><span>My company: software and services with AI at the core, built with AI.</span></li>
+<li><b>PocketKnife</b><span>An :e product in development: a plug-and-play gateway that cuts LLM token usage without hurting quality or speed.</span></li>
+<li><b>Communications agency, with Kaarthiega</b><span>Social media, corporate communications, websites and AI automation for SMEs and corporate teams in the Klang Valley. Launching 2 January 2027.</span></li>
+</ul>
+</section>
+
+<section class="sec" style="--i:6">
+<h2>Toolkit</h2>
+<p>TypeScript, NestJS, Next.js, React, Elixir and Phoenix LiveView, PostgreSQL, Prisma, Google Cloud, GitHub Actions, Claude Code.</p>
+</section>
+
+<section class="sec" style="--i:7">
+<h2>Contact</h2>
+<div>
+<ul class="cont">
+<li><span>Phone, WhatsApp</span><a href="https://wa.me/60132516527">+60 13 251 6527</a></li>
+<li><span>Email</span><a href="mailto:pavi.kunusilin@live.com">pavi.kunusilin@live.com</a></li>
+<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/pavikunusilin/">in/pavikunusilin</a></li>
+<li><span>GitHub</span><a href="https://github.com/pavikunusilin">pavikunusilin</a></li>
+</ul>
+<div class="btns">
+<a class="btn fill" href="pavi-kunusilin.vcf" download style="text-decoration:none;display:inline-flex;align-items:center">Save contact</a>
+<button class="btn" type="button" id="copyall">Copy my details</button>
+<button class="btn" type="button" id="copylink">Copy link to this card</button>
+</div>
+<p class="note" id="note" role="status"></p>
+</div>
+</section>
+
+</div>
+
+<p class="end">Pavi Kunusilin, Kuala Lumpur</p>
+</div>
+
+<script>
+{
+const CARD_URL='https://pavikunusilin.github.io/';
+const more=document.getElementById('more');
+const btn=document.getElementById('open');
+const lab=document.getElementById('openlab');
+const note=document.getElementById('note');
+
+function setOpen(o,scroll){
+  more.hidden=!o;
+  btn.setAttribute('aria-expanded',String(o));
+  lab.textContent=o?'Show less':'More about me';
+  if(o){more.classList.remove('go');void more.offsetWidth;more.classList.add('go');
+    if(scroll)more.scrollIntoView({behavior:'smooth',block:'start'})}
+  try{history.replaceState(null,'',o?'#more':location.pathname+location.search)}catch(e){}
+}
+btn.addEventListener('click',()=>setOpen(btn.getAttribute('aria-expanded')!=='true',true));
+document.querySelector('.card').addEventListener('click',()=>{if(more.hidden)setOpen(true,true)});
+if(location.hash==='#more')setOpen(true,false);
+
+const details='Pavi Kunusilin\nSoftware engineer, product and delivery lead. Founder of :e\nPhone and WhatsApp: +60 13 251 6527\nEmail: pavi.kunusilin@live.com\nLinkedIn: https://www.linkedin.com/in/pavikunusilin/\nGitHub: https://github.com/pavikunusilin\nCard: '+CARD_URL;
+async function copy(t,what){
+  try{await navigator.clipboard.writeText(t);note.textContent=what+' copied.'}
+  catch(e){note.textContent='Copying is blocked here. Press and hold the details above to copy them.'}
+}
+document.getElementById('copyall').addEventListener('click',()=>copy(details,'Details'));
+document.getElementById('copylink').addEventListener('click',()=>copy(CARD_URL,'Link'));
+}
+</script>
+</body>
+</html>
